@@ -42,8 +42,9 @@ public class AddressParserApp {
             ParsedComponent[] components = parser.parseAddress(address);
 
             // Print the parsed components
+            System.out.println("--------------------------------");
             System.out.println("Original address: " + address);
-            System.out.println("\nParsed components:");
+            System.out.println("Parsed components:");
             for (ParsedComponent component : components) {
                 System.out.printf("%s: %s%n", component.getLabel(), component.getValue());
             }
