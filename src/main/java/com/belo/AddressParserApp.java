@@ -35,8 +35,8 @@ public class AddressParserApp {
                 System.exit(0);
             }
 
-            // Initialize the jpostal parser
-            AddressParser parser = AddressParser.getInstance();
+            // Initialize the Argentine address parser
+            ArgentineAddressParser parser = new ArgentineAddressParser();
             
             // Parse the address
             ParsedComponent[] components = parser.parseAddress(address);
